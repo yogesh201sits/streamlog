@@ -1,7 +1,20 @@
-# StreamLog
+<div align="center">
+  <img
+    width="300"
+    height="300"
+    alt="steamlog"
+    src="https://github.com/user-attachments/assets/22753a6a-490d-4915-8aed-0301649dda0e"
+  />
 
-**A Kafka-powered, event-driven log ingestion and processing pipeline built with Bun, TypeScript, and Hono.**
+  <h1>StreamLog</h1>
 
+  <p>
+    <strong>
+      A Kafka-powered, event-driven log ingestion and processing pipeline
+      built with Bun, TypeScript, and Hono.
+    </strong>
+  </p>
+</div>
 StreamLog decouples log ingestion from processing using Apache Kafka, creating a foundation for scalable and reliable log-processing infrastructure.
 
 <p align="center">
